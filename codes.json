@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-29 04:03 北京时间",
-  "lastSinceId": "2126712316515467652",
+  "lastUpdated": "2026-11-29 04:18 北京时间",
+  "lastSinceId": "2126768049076473879",
   "total": 120,
-  "available": 10,
+  "available": 11,
   "codes": [
+    {
+      "code": "E6DSGX",
+      "postId": "2126766277381533806",
+      "author": "jlylxw",
+      "postUrl": "https://x.com/jlylxw/status/2126766277381533806",
+      "postedAt": "2026-11-29 03:52:48 北京时间",
+      "postedAtUtc": "2026-11-28T19:52:48.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "799CMC",
       "postId": "2126711332246557067",
@@ -1540,19 +1553,6 @@
     },
     {
       "code": "B7J5LF",
-      "postId": "2125266721493889229",
-      "author": "yituihi",
-      "postUrl": "https://x.com/yituihi/status/2125266721493889229",
-      "postedAt": "2026-11-25 00:34:06 北京时间",
-      "postedAtUtc": "2026-11-24T16:34:06.000Z",
-      "replyCount": 7,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "Z9P3RC",
       "postId": "2125266721493889229",
       "author": "yituihi",
       "postUrl": "https://x.com/yituihi/status/2125266721493889229",
