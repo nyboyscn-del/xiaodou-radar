@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-28 23:48 北京时间",
-  "lastSinceId": "2126701812220866765",
+  "lastUpdated": "2026-11-29 00:03 北京时间",
+  "lastSinceId": "2126702849602293854",
   "total": 120,
-  "available": 11,
+  "available": 10,
   "codes": [
     {
       "code": "P2Q4MU",
@@ -11,8 +11,8 @@
       "postUrl": "https://x.com/yu1632069353758/status/2126701302227046445",
       "postedAt": "2026-11-28 23:34:37 北京时间",
       "postedAtUtc": "2026-11-28T15:34:37.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 2,
+      "status": "maybe_used",
       "expires": "",
       "platform": "X",
       "source": "good1uck"
