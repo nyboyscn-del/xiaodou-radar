@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-29 06:03 北京时间",
-  "lastSinceId": "2126768049076473879",
+  "lastUpdated": "2026-11-29 06:18 北京时间",
+  "lastSinceId": "2126798162954527153",
   "total": 120,
-  "available": 11,
+  "available": 12,
   "codes": [
+    {
+      "code": "X2TMUB",
+      "postId": "2126798162954527153",
+      "author": "Feigong_Robot",
+      "postUrl": "https://x.com/Feigong_Robot/status/2126798162954527153",
+      "postedAt": "2026-11-29 05:59:30 北京时间",
+      "postedAtUtc": "2026-11-28T21:59:30.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 05:58",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "E6DSGX",
       "postId": "2126766277381533806",
@@ -1540,19 +1553,6 @@
     },
     {
       "code": "T6N2WY",
-      "postId": "2125266721493889229",
-      "author": "yituihi",
-      "postUrl": "https://x.com/yituihi/status/2125266721493889229",
-      "postedAt": "2026-11-25 00:34:06 北京时间",
-      "postedAtUtc": "2026-11-24T16:34:06.000Z",
-      "replyCount": 7,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "B7J5LF",
       "postId": "2125266721493889229",
       "author": "yituihi",
       "postUrl": "https://x.com/yituihi/status/2125266721493889229",
