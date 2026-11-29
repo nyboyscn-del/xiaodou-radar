@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-29 22:18 北京时间",
-  "lastSinceId": "2127034366388056448",
-  "total": 19,
-  "available": 9,
+  "lastUpdated": "2026-11-29 22:33 北京时间",
+  "lastSinceId": "2127045431540756557",
+  "total": 20,
+  "available": 8,
   "codes": [
+    {
+      "code": "V26788",
+      "postId": "2127042902597726709",
+      "author": "ruleyyourmind",
+      "postUrl": "https://x.com/ruleyyourmind/status/2127042902597726709",
+      "postedAt": "2026-11-29 22:12:01 北京时间",
+      "postedAtUtc": "2026-11-29T14:12:01.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "expires": "2026-12-01 22:10",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "X8YXUJ",
       "postId": "2127033395146285222",
@@ -37,8 +50,8 @@
       "postUrl": "https://x.com/Snack_Mar/status/2127027594751328625",
       "postedAt": "2026-11-29 21:11:11 北京时间",
       "postedAtUtc": "2026-11-29T13:11:11.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-01 19:54",
       "platform": "X",
       "source": "good1uck"
