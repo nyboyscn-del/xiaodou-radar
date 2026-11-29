@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30 00:03 北京时间",
+  "lastUpdated": "2026-11-30 00:18 北京时间",
   "lastSinceId": "2127065456922280295",
-  "total": 18,
+  "total": 17,
   "available": 6,
   "codes": [
     {
@@ -222,19 +222,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "799CMC",
-      "postId": "2126711332246557067",
-      "author": "yydsstg",
-      "postUrl": "https://x.com/yydsstg/status/2126711332246557067",
-      "postedAt": "2026-11-29 00:14:28 北京时间",
-      "postedAtUtc": "2026-11-28T16:14:28.000Z",
-      "replyCount": 2,
-      "status": "maybe_used",
-      "expires": "2026-11-30 11:42",
       "platform": "X",
       "source": "good1uck"
     }
