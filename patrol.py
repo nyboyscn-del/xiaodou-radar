@@ -11,6 +11,7 @@
   - 状态按原帖回复数推断：0 回复 = maybe_available，否则 maybe_used
   - 同码去重，保留信息更全/更新的一条；新码在前（按发帖时间倒序）
   - 已过期（expires 已过）的不收录；confirmed_used 不收录
+  - 只留 24 小时内新码：发帖时间距今超过 24 小时的不收录（与首页定位句一致，2026-11-29 起）
 """
 import json, os, re, subprocess, sys, urllib.request
 from datetime import datetime, timezone, timedelta
@@ -34,6 +35,21 @@ def valid_code(c):
     if c in DENY:
         return False
     return True
+
+def parse_posted(n):
+    u = n.get("postedAtUtc") or ""
+    if u:
+        try:
+            return datetime.fromisoformat(u.replace("Z", "+00:00"))
+        except Exception:
+            pass
+    s = (n.get("postedAt") or "").replace(" 北京时间", "").strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M"):
+        try:
+            return datetime.strptime(s, fmt).replace(tzinfo=BJ)
+        except Exception:
+            continue
+    return None
 
 def parse_expires(s):
     if not s:
@@ -183,6 +199,9 @@ def main():
     for n in merged.values():
         exp_dt = parse_expires(n.get("expires"))
         if exp_dt and exp_dt < now:
+            continue
+        pdt = parse_posted(n)
+        if pdt and pdt < now - timedelta(hours=24):
             continue
         codes.append(n)
     def sortkey(n):
