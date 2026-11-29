@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-29 21:03 北京时间",
-  "lastSinceId": "2127011807785304182",
-  "total": 15,
-  "available": 5,
+  "lastUpdated": "2026-11-29 21:18 北京时间",
+  "lastSinceId": "2127023766291333471",
+  "total": 16,
+  "available": 6,
   "codes": [
+    {
+      "code": "84L3PM",
+      "postId": "2127023766291333471",
+      "author": "Henrylin0925",
+      "postUrl": "https://x.com/Henrylin0925/status/2127023766291333471",
+      "postedAt": "2026-11-29 20:55:58 北京时间",
+      "postedAtUtc": "2026-11-29T12:55:58.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 17:25",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "AB88K6",
       "postId": "2127008421312659729",
