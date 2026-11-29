@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29 12:33 北京时间",
+  "lastUpdated": "2026-11-29 12:48 北京时间",
   "lastSinceId": "2126836549014933668",
   "total": 120,
   "available": 12,
@@ -92,19 +92,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-11-30 22:41",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "F9DTYY",
-      "postId": "2126662086487105869",
-      "author": "wwwghks",
-      "postUrl": "https://x.com/wwwghks/status/2126662086487105869",
-      "postedAt": "2026-11-28 20:58:47 北京时间",
-      "postedAtUtc": "2026-11-28T12:58:47.000Z",
-      "replyCount": 5,
-      "status": "maybe_used",
-      "expires": "2026-11-29 12:46",
       "platform": "X",
       "source": "good1uck"
     },
@@ -326,19 +313,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-11-29 17:01",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "W36Z5Q",
-      "postId": "2126189541375840360",
-      "author": "HzeroixSco26",
-      "postUrl": "https://x.com/HzeroixSco26/status/2126189541375840360",
-      "postedAt": "2026-11-27 13:41:04 北京时间",
-      "postedAtUtc": "2026-11-27T05:41:04.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-11-29 12:42",
       "platform": "X",
       "source": "good1uck"
     },
@@ -1553,6 +1527,32 @@
     },
     {
       "code": "T6N2WY",
+      "postId": "2125266721493889229",
+      "author": "yituihi",
+      "postUrl": "https://x.com/yituihi/status/2125266721493889229",
+      "postedAt": "2026-11-25 00:34:06 北京时间",
+      "postedAtUtc": "2026-11-24T16:34:06.000Z",
+      "replyCount": 7,
+      "status": "maybe_used",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "B7J5LF",
+      "postId": "2125266721493889229",
+      "author": "yituihi",
+      "postUrl": "https://x.com/yituihi/status/2125266721493889229",
+      "postedAt": "2026-11-25 00:34:06 北京时间",
+      "postedAtUtc": "2026-11-24T16:34:06.000Z",
+      "replyCount": 7,
+      "status": "maybe_used",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "Z9P3RC",
       "postId": "2125266721493889229",
       "author": "yituihi",
       "postUrl": "https://x.com/yituihi/status/2125266721493889229",
