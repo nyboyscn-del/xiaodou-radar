@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-29 21:18 北京时间",
-  "lastSinceId": "2127023766291333471",
-  "total": 16,
-  "available": 6,
+  "lastUpdated": "2026-11-29 21:33 北京时间",
+  "lastSinceId": "2127027594751328625",
+  "total": 17,
+  "available": 7,
   "codes": [
+    {
+      "code": "S4QFXB",
+      "postId": "2127027594751328625",
+      "author": "Snack_Mar",
+      "postUrl": "https://x.com/Snack_Mar/status/2127027594751328625",
+      "postedAt": "2026-11-29 21:11:11 北京时间",
+      "postedAtUtc": "2026-11-29T13:11:11.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 19:54",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "84L3PM",
       "postId": "2127023766291333471",
