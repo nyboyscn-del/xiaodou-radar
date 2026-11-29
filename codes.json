@@ -1,9 +1,35 @@
 {
-  "lastUpdated": "2026-11-29 21:33 北京时间",
-  "lastSinceId": "2127027594751328625",
-  "total": 17,
-  "available": 7,
+  "lastUpdated": "2026-11-29 21:48 北京时间",
+  "lastSinceId": "2127034366388056448",
+  "total": 19,
+  "available": 9,
   "codes": [
+    {
+      "code": "X8YXUJ",
+      "postId": "2127033395146285222",
+      "author": "gagbtr",
+      "postUrl": "https://x.com/gagbtr/status/2127033395146285222",
+      "postedAt": "2026-11-29 21:34:14 北京时间",
+      "postedAtUtc": "2026-11-29T13:34:14.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "RA6GQK",
+      "postId": "2127033287344607423",
+      "author": "a89eef9371",
+      "postUrl": "https://x.com/a89eef9371/status/2127033287344607423",
+      "postedAt": "2026-11-29 21:33:48 北京时间",
+      "postedAtUtc": "2026-11-29T13:33:48.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 11:24",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "S4QFXB",
       "postId": "2127027594751328625",
