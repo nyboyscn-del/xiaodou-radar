@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-29 17:03 北京时间",
+  "lastUpdated": "2026-11-29 17:18 北京时间",
   "lastSinceId": "2126836549014933668",
   "total": 120,
-  "available": 10,
+  "available": 9,
   "codes": [
     {
       "code": "X2TMUB",
@@ -274,19 +274,6 @@
       "replyCount": 1,
       "status": "maybe_used",
       "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "3RGZM5",
-      "postId": "2126243841934348700",
-      "author": "runyixuan",
-      "postUrl": "https://x.com/runyixuan/status/2126243841934348700",
-      "postedAt": "2026-11-27 17:16:50 北京时间",
-      "postedAtUtc": "2026-11-27T09:16:50.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-11-29 17:14",
       "platform": "X",
       "source": "good1uck"
     },
@@ -1553,6 +1540,19 @@
     },
     {
       "code": "Q2F7VH",
+      "postId": "2125266721493889229",
+      "author": "yituihi",
+      "postUrl": "https://x.com/yituihi/status/2125266721493889229",
+      "postedAt": "2026-11-25 00:34:06 北京时间",
+      "postedAtUtc": "2026-11-24T16:34:06.000Z",
+      "replyCount": 7,
+      "status": "maybe_used",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "Y5W6TN",
       "postId": "2125266721493889229",
       "author": "yituihi",
       "postUrl": "https://x.com/yituihi/status/2125266721493889229",
