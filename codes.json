@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-29 20:48 北京时间",
+  "lastUpdated": "2026-11-29 21:03 北京时间",
   "lastSinceId": "2127011807785304182",
-  "total": 16,
-  "available": 6,
+  "total": 15,
+  "available": 5,
   "codes": [
     {
       "code": "AB88K6",
@@ -196,19 +196,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-11-30 22:41",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "22BYHZ",
-      "postId": "2126659931411726636",
-      "author": "fuguige8",
-      "postUrl": "https://x.com/fuguige8/status/2126659931411726636",
-      "postedAt": "2026-11-28 20:50:13 北京时间",
-      "postedAtUtc": "2026-11-28T12:50:13.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-11-30 20:50",
       "platform": "X",
       "source": "good1uck"
     }
