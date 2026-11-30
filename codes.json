@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01 00:03 北京时间",
-  "lastSinceId": "2127423161914511585",
-  "total": 31,
-  "available": 18,
+  "lastUpdated": "2026-12-01 00:18 北京时间",
+  "lastSinceId": "2127433573405987182",
+  "total": 29,
+  "available": 17,
   "codes": [
     {
       "code": "B56B5V",
@@ -245,8 +245,8 @@
       "postUrl": "https://x.com/yscyao/status/2127252845779206149",
       "postedAt": "2026-11-30 12:06:15 北京时间",
       "postedAtUtc": "2026-11-30T04:06:15.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-02 05:55",
       "platform": "X",
       "source": "good1uck"
@@ -378,32 +378,6 @@
       "replyCount": 2,
       "status": "maybe_used",
       "expires": "2026-12-02 00:23",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "GQQJZ7",
-      "postId": "2127074402848395378",
-      "author": "awe0_io",
-      "postUrl": "https://x.com/awe0_io/status/2127074402848395378",
-      "postedAt": "2026-11-30 00:17:11 北京时间",
-      "postedAtUtc": "2026-11-29T16:17:11.000Z",
-      "replyCount": 2,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "RUTW5L",
-      "postId": "2127074402848395378",
-      "author": "awe0_io",
-      "postUrl": "https://x.com/awe0_io/status/2127074402848395378",
-      "postedAt": "2026-11-30 00:17:11 北京时间",
-      "postedAtUtc": "2026-11-29T16:17:11.000Z",
-      "replyCount": 2,
-      "status": "maybe_used",
-      "expires": "",
       "platform": "X",
       "source": "good1uck"
     }
