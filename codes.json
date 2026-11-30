@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-30 10:48 北京时间",
-  "lastSinceId": "2127221078699458954",
-  "total": 22,
-  "available": 7,
+  "lastUpdated": "2026-11-30 11:03 北京时间",
+  "lastSinceId": "2127232583268495848",
+  "total": 23,
+  "available": 8,
   "codes": [
+    {
+      "code": "86GCFP",
+      "postId": "2127230949176013049",
+      "author": "rozenri",
+      "postUrl": "https://x.com/rozenri/status/2127230949176013049",
+      "postedAt": "2026-11-30 10:39:14 北京时间",
+      "postedAtUtc": "2026-11-30T02:39:14.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 14:08",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "UY3ALG",
       "postId": "2127118089640939775",
