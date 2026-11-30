@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-30 21:03 北京时间",
-  "lastSinceId": "2127384887082787141",
+  "lastUpdated": "2026-11-30 21:18 北京时间",
+  "lastSinceId": "2127387202938339600",
   "total": 34,
-  "available": 18,
+  "available": 19,
   "codes": [
+    {
+      "code": "QT82XK",
+      "postId": "2127387202938339600",
+      "author": "wolaikanxia",
+      "postUrl": "https://x.com/wolaikanxia/status/2127387202938339600",
+      "postedAt": "2026-11-30 21:00:08 北京时间",
+      "postedAtUtc": "2026-11-30T13:00:08.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "9H4DQF",
       "postId": "2127384887082787141",
@@ -430,19 +443,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-01 11:24",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "S4QFXB",
-      "postId": "2127027594751328625",
-      "author": "Snack_Mar",
-      "postUrl": "https://x.com/Snack_Mar/status/2127027594751328625",
-      "postedAt": "2026-11-29 21:11:11 北京时间",
-      "postedAtUtc": "2026-11-29T13:11:11.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-01 19:54",
       "platform": "X",
       "source": "good1uck"
     }
