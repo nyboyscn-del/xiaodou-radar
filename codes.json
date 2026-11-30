@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-12-01 00:33 北京时间",
-  "lastSinceId": "2127433573405987182",
-  "total": 28,
+  "lastUpdated": "2026-12-01 00:48 北京时间",
+  "lastSinceId": "2127438275610869785",
+  "total": 29,
   "available": 17,
   "codes": [
+    {
+      "code": "R5WWJT",
+      "postId": "2127438275610869785",
+      "author": "nowXono",
+      "postUrl": "https://x.com/nowXono/status/2127438275610869785",
+      "postedAt": "2026-12-01 00:23:05 北京时间",
+      "postedAtUtc": "2026-11-30T16:23:05.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "expires": "2026-12-03 00:21",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "B56B5V",
       "postId": "2127423161914511585",
