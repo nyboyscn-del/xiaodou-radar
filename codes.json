@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30 22:03 北京时间",
+  "lastUpdated": "2026-11-30 22:18 北京时间",
   "lastSinceId": "2127397783795818649",
-  "total": 34,
+  "total": 33,
   "available": 19,
   "codes": [
     {
@@ -430,19 +430,6 @@
       "replyCount": 2,
       "status": "maybe_used",
       "expires": "2026-12-01 22:18",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "V26788",
-      "postId": "2127042902597726709",
-      "author": "ruleyyourmind",
-      "postUrl": "https://x.com/ruleyyourmind/status/2127042902597726709",
-      "postedAt": "2026-11-29 22:12:01 北京时间",
-      "postedAtUtc": "2026-11-29T14:12:01.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-01 22:10",
       "platform": "X",
       "source": "good1uck"
     }
