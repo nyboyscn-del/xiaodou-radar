@@ -1,9 +1,35 @@
 {
-  "lastUpdated": "2026-11-30 21:33 北京时间",
-  "lastSinceId": "2127387202938339600",
+  "lastUpdated": "2026-11-30 21:48 北京时间",
+  "lastSinceId": "2127397783795818649",
   "total": 34,
   "available": 19,
   "codes": [
+    {
+      "code": "EDF3LH",
+      "postId": "2127397783795818649",
+      "author": "ADOUBE3",
+      "postUrl": "https://x.com/ADOUBE3/status/2127397783795818649",
+      "postedAt": "2026-11-30 21:42:11 北京时间",
+      "postedAtUtc": "2026-11-30T13:42:11.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 10:52",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "TYFTC8",
+      "postId": "2127396767629262855",
+      "author": "yanlin_du88744",
+      "postUrl": "https://x.com/yanlin_du88744/status/2127396767629262855",
+      "postedAt": "2026-11-30 21:38:09 北京时间",
+      "postedAtUtc": "2026-11-30T13:38:09.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-11-30 22:27",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "QT82XK",
       "postId": "2127387202938339600",
@@ -417,32 +443,6 @@
       "replyCount": 1,
       "status": "maybe_used",
       "expires": "2026-12-01 22:10",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "X8YXUJ",
-      "postId": "2127033395146285222",
-      "author": "gagbtr",
-      "postUrl": "https://x.com/gagbtr/status/2127033395146285222",
-      "postedAt": "2026-11-29 21:34:14 北京时间",
-      "postedAtUtc": "2026-11-29T13:34:14.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "RA6GQK",
-      "postId": "2127033287344607423",
-      "author": "a89eef9371",
-      "postUrl": "https://x.com/a89eef9371/status/2127033287344607423",
-      "postedAt": "2026-11-29 21:33:48 北京时间",
-      "postedAtUtc": "2026-11-29T13:33:48.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-01 11:24",
       "platform": "X",
       "source": "good1uck"
     }
