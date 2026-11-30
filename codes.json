@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-30 11:18 北京时间",
-  "lastSinceId": "2127235307305382058",
-  "total": 24,
-  "available": 9,
+  "lastUpdated": "2026-11-30 11:33 北京时间",
+  "lastSinceId": "2127240489384722442",
+  "total": 25,
+  "available": 10,
   "codes": [
+    {
+      "code": "U7WS3U",
+      "postId": "2127239095760146450",
+      "author": "mickeywaley",
+      "postUrl": "https://x.com/mickeywaley/status/2127239095760146450",
+      "postedAt": "2026-11-30 11:11:37 北京时间",
+      "postedAtUtc": "2026-11-30T03:11:37.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 10:45",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "H9QYPN",
       "postId": "2127233685770666126",
