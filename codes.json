@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-11-30 15:03 北京时间",
-  "lastSinceId": "2127254639053779454",
-  "total": 29,
-  "available": 12,
+  "lastUpdated": "2026-11-30 15:18 北京时间",
+  "lastSinceId": "2127297051012862132",
+  "total": 30,
+  "available": 13,
   "codes": [
+    {
+      "code": "GL6XAL",
+      "postId": "2127294095546880016",
+      "author": "Ava06818",
+      "postUrl": "https://x.com/Ava06818/status/2127294095546880016",
+      "postedAt": "2026-11-30 14:50:10 北京时间",
+      "postedAtUtc": "2026-11-30T06:50:10.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 14:27",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "M59JFQ",
       "postId": "2127253486350024821",
