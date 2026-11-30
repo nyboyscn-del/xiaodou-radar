@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01 01:48 北京时间",
-  "lastSinceId": "2127442413346267163",
-  "total": 29,
-  "available": 17,
+  "lastUpdated": "2026-12-01 02:03 北京时间",
+  "lastSinceId": "2127452498453770721",
+  "total": 27,
+  "available": 15,
   "codes": [
     {
       "code": "58HC43",
@@ -24,7 +24,7 @@
       "postUrl": "https://x.com/nowXono/status/2127438275610869785",
       "postedAt": "2026-12-01 00:23:05 北京时间",
       "postedAtUtc": "2026-11-30T16:23:05.000Z",
-      "replyCount": 1,
+      "replyCount": 3,
       "status": "maybe_used",
       "expires": "2026-12-03 00:21",
       "platform": "X",
@@ -351,32 +351,6 @@
       "postedAtUtc": "2026-11-29T19:10:47.000Z",
       "replyCount": 5,
       "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "N5S6TU",
-      "postId": "2127100042565816684",
-      "author": "Mz11001",
-      "postUrl": "https://x.com/Mz11001/status/2127100042565816684",
-      "postedAt": "2026-11-30 01:59:04 北京时间",
-      "postedAtUtc": "2026-11-29T17:59:04.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "W5GBVK",
-      "postId": "2127100042565816684",
-      "author": "Mz11001",
-      "postUrl": "https://x.com/Mz11001/status/2127100042565816684",
-      "postedAt": "2026-11-30 01:59:04 北京时间",
-      "postedAtUtc": "2026-11-29T17:59:04.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
       "expires": "",
       "platform": "X",
       "source": "good1uck"
