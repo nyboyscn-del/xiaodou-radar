@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-12-01 13:03 北京时间",
-  "lastSinceId": "2127623881368428694",
-  "total": 23,
-  "available": 13,
+  "lastUpdated": "2026-12-01 13:18 北京时间",
+  "lastSinceId": "2127628447589568683",
+  "total": 24,
+  "available": 14,
   "codes": [
+    {
+      "code": "H3XXM7",
+      "postId": "2127628447589568683",
+      "author": "jionghuizhang",
+      "postUrl": "https://x.com/jionghuizhang/status/2127628447589568683",
+      "postedAt": "2026-12-01 12:58:45 北京时间",
+      "postedAtUtc": "2026-12-01T04:58:45.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "UUXQZ7",
       "postId": "2127611614866346023",
