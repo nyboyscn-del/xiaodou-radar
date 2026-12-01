@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01 10:48 北京时间",
+  "lastUpdated": "2026-12-01 11:03 北京时间",
   "lastSinceId": "2127566274829889631",
-  "total": 29,
-  "available": 17,
+  "total": 27,
+  "available": 15,
   "codes": [
     {
       "code": "ESJX5V",
@@ -92,19 +92,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-02 23:20",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "EDF3LH",
-      "postId": "2127397783795818649",
-      "author": "ADOUBE3",
-      "postUrl": "https://x.com/ADOUBE3/status/2127397783795818649",
-      "postedAt": "2026-11-30 21:42:11 北京时间",
-      "postedAtUtc": "2026-11-30T13:42:11.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-01 10:52",
       "platform": "X",
       "source": "good1uck"
     },
@@ -365,19 +352,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-02 10:45",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "H9QYPN",
-      "postId": "2127233685770666126",
-      "author": "yanan27025188",
-      "postUrl": "https://x.com/yanan27025188/status/2127233685770666126",
-      "postedAt": "2026-11-30 10:50:07 北京时间",
-      "postedAtUtc": "2026-11-30T02:50:07.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
       "platform": "X",
       "source": "good1uck"
     }
