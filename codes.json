@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01 16:18 北京时间",
+  "lastUpdated": "2026-12-01 16:33 北京时间",
   "lastSinceId": "2127674907219923279",
-  "total": 20,
+  "total": 17,
   "available": 12,
   "codes": [
     {
@@ -220,45 +220,6 @@
       "postedAt": "2026-11-30 16:33:36 北京时间",
       "postedAtUtc": "2026-11-30T08:33:36.000Z",
       "replyCount": 10,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "Z6KW8W",
-      "postId": "2127318291756851330",
-      "author": "StarDomain_",
-      "postUrl": "https://x.com/StarDomain_/status/2127318291756851330",
-      "postedAt": "2026-11-30 16:26:19 北京时间",
-      "postedAtUtc": "2026-11-30T08:26:19.000Z",
-      "replyCount": 3,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "GF4XQE",
-      "postId": "2127318291756851330",
-      "author": "StarDomain_",
-      "postUrl": "https://x.com/StarDomain_/status/2127318291756851330",
-      "postedAt": "2026-11-30 16:26:19 北京时间",
-      "postedAtUtc": "2026-11-30T08:26:19.000Z",
-      "replyCount": 3,
-      "status": "maybe_used",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "J85UFP",
-      "postId": "2127318291756851330",
-      "author": "StarDomain_",
-      "postUrl": "https://x.com/StarDomain_/status/2127318291756851330",
-      "postedAt": "2026-11-30 16:26:19 北京时间",
-      "postedAtUtc": "2026-11-30T08:26:19.000Z",
-      "replyCount": 3,
       "status": "maybe_used",
       "expires": "",
       "platform": "X",
