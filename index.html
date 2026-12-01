@@ -172,7 +172,10 @@
    指标：pv-total 打开页面总次数 / uv-total 近似独立访客（同浏览器每天计一次）
         pv-from-x|search|direct|other 来源分布 / copy-total 复制邀请码次数
         pv-YYYY-MM-DD、copy-YYYY-MM-DD 每日分项（日期按北京时间） */
-const STAT_NS = 'https://abacus.jasoncameron.dev/hit/xiaodou-radar-nyboys4/';
+let STAT_NS = 'https://abacus.jasoncameron.dev/hit/xiaodou-radar-nyboys4/';
+// 国内版（CN）单独埋点：在 trackPageview 执行前先判定并切命名空间，pv/uv/来源计数打进独立命名空间，与 X 版分开
+const STAT_IS_CN = new URLSearchParams(location.search).get('v') === 'cn' || window.FORCE_CN === true;
+if (STAT_IS_CN) STAT_NS = 'https://abacus.jasoncameron.dev/hit/xiaodou-radar-nyboys4-cn/';
 function bjToday() {
   try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date()); }
   catch (e) { return new Date().toISOString().slice(0, 10); }
@@ -316,6 +319,8 @@ paintSoundBtn();
 
 /* 国内版（?v=cn 或部署注入 FORCE_CN）：隐藏 X 关注与 X 报码，换公众号领码指引与复制文案报码 */
 const IS_CN = new URLSearchParams(location.search).get('v') === 'cn' || window.FORCE_CN === true;
+// 国内版（CN）单独埋点：全部统计打进独立命名空间，与 X 版分开计数；键名不变、只换命名空间前缀
+if (IS_CN) STAT_NS = 'https://abacus.jasoncameron.dev/hit/xiaodou-radar-nyboys4-cn/';
 if (IS_CN) {
   document.querySelector('.followbar').style.display = 'none';
   document.getElementById('wxbar').style.display = 'flex';
