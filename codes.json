@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01 16:48 北京时间",
+  "lastUpdated": "2026-12-01 17:03 北京时间",
   "lastSinceId": "2127674907219923279",
-  "total": 14,
-  "available": 10,
+  "total": 13,
+  "available": 9,
   "codes": [
     {
       "code": "H3XXM7",
@@ -170,19 +170,6 @@
       "replyCount": 2,
       "status": "maybe_used",
       "expires": "2026-12-02 19:11",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "4UUM7H",
-      "postId": "2127324955536982412",
-      "author": "xiaofeng01",
-      "postUrl": "https://x.com/xiaofeng01/status/2127324955536982412",
-      "postedAt": "2026-11-30 16:52:47 北京时间",
-      "postedAtUtc": "2026-11-30T08:52:47.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-02 11:19",
       "platform": "X",
       "source": "good1uck"
     }
