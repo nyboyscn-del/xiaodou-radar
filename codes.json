@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-01 20:48 北京时间",
+  "lastUpdated": "2026-12-01 21:03 北京时间",
   "lastSinceId": "2127718728515088886",
-  "total": 15,
-  "available": 11,
+  "total": 13,
+  "available": 9,
   "codes": [
     {
       "code": "4SBUW6",
@@ -170,32 +170,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-02 23:20",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "QT82XK",
-      "postId": "2127387202938339600",
-      "author": "wolaikanxia",
-      "postUrl": "https://x.com/wolaikanxia/status/2127387202938339600",
-      "postedAt": "2026-11-30 21:00:08 北京时间",
-      "postedAtUtc": "2026-11-30T13:00:08.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "9H4DQF",
-      "postId": "2127384887082787141",
-      "author": "micj49872454",
-      "postUrl": "https://x.com/micj49872454/status/2127384887082787141",
-      "postedAt": "2026-11-30 20:50:56 北京时间",
-      "postedAtUtc": "2026-11-30T12:50:56.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-02 20:47",
       "platform": "X",
       "source": "good1uck"
     }
