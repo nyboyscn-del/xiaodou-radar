@@ -1,9 +1,35 @@
 {
-  "lastUpdated": "2026-12-01 17:48 北京时间",
-  "lastSinceId": "2127674907219923279",
-  "total": 13,
-  "available": 9,
+  "lastUpdated": "2026-12-01 18:03 北京时间",
+  "lastSinceId": "2127702198385836034",
+  "total": 15,
+  "available": 11,
   "codes": [
+    {
+      "code": "53EM4N",
+      "postId": "2127702198385836034",
+      "author": "d515399",
+      "postUrl": "https://x.com/d515399/status/2127702198385836034",
+      "postedAt": "2026-12-01 17:51:49 北京时间",
+      "postedAtUtc": "2026-12-01T09:51:49.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-03 16:29",
+      "platform": "X",
+      "source": "good1uck"
+    },
+    {
+      "code": "NESH2N",
+      "postId": "2127697842815057962",
+      "author": "miaodouo",
+      "postUrl": "https://x.com/miaodouo/status/2127697842815057962",
+      "postedAt": "2026-12-01 17:34:31 北京时间",
+      "postedAtUtc": "2026-12-01T09:34:31.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-03 11:04",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "H3XXM7",
       "postId": "2127628447589568683",
