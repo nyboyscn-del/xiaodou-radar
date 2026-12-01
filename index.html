@@ -37,6 +37,10 @@
   .relaybar b.t { color: #1c6fe0; }
   .relaybar .relaybtn { background: #1c6fe0; color: #fff; border: 0; border-radius: 999px; padding: 9px 24px; font-size: 14px; font-weight: 700; cursor: pointer; margin-top: 10px; }
   .relaybar .relaybtn:hover { background: #155bc0; }
+  .freshbar { background: #fff7e6; border: 1px solid #f0d9a8; border-radius: 12px; padding: 12px 16px; margin: 14px 0; font-size: 13px; line-height: 1.9; }
+  .freshbar b.t { color: #7a5200; }
+  .freshbar .fresh { color: #7a5200; }
+  .freshbar .fresh b { color: #e8590c; }
   button.copy { background: #e8590c; color: #fff; border: 0; border-radius: 8px; padding: 8px 22px; font-size: 15px; cursor: pointer; margin-top: 10px; }
   button.copy:active { opacity: .8; }
   button.next { background: #fff; color: #1c2333; border: 1px solid #d5d9e2; border-radius: 8px; padding: 8px 18px; font-size: 14px; cursor: pointer; margin-top: 10px; margin-left: 8px; }
@@ -118,6 +122,11 @@
     <b class="t">用上了？回传一枚，帮下一个人</b><br>
     注册成功后，你也会拿到一枚自己的邀请码。用不上的话回传到这里，下一位就不用到处找码了。<br>
     <button class="relaybtn" id="relayGo">回传我的邀请码</button>
+  </div>
+
+  <div class="freshbar">
+    <div class="fresh">近 30 分钟新发 <b id="freshCount">–</b> 条</div>
+    <b class="t">🛡️ 试码提醒</b>：只试 10 分钟内发出的码，最多连试 2 到 3 个。连续填失效码可能触发小豆今日验码次数上限，被锁一天——别挨个试旧码。
   </div>
 
   <div class="notice"><b>⚠️ 别付钱买码。</b>闲鱼等平台已有人反映买码被骗，还有卖家要求先付押金、激活后把新生成的码返还再转卖的套路。本站的码全部来自公开分享，免费。</div>
@@ -212,12 +221,23 @@ function copyCode(c, btn) {
 }
 function esc(s) { return String(s ?? '').replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m])); }
 
+function freshCount(codes, now) {
+  const nowMs = now || Date.now();
+  return (codes || []).filter(c => {
+    if (!c.postedAtUtc) return false;
+    const t = Date.parse(c.postedAtUtc);
+    if (isNaN(t)) return false;
+    return nowMs - t <= 30 * 60 * 1000;
+  }).length;
+}
+
 function render() {
   const codes = DATA.codes || [];
   const avail = codes.filter(c => c.status === 'maybe_available' && !tried.has(c.code));
   document.getElementById('stTotal').textContent = codes.length;
   document.getElementById('stAvail').textContent = avail.length;
   document.getElementById('stUpdate').textContent = (DATA.lastUpdated || '—').replace(' 北京时间','');
+  document.getElementById('freshCount').textContent = freshCount(codes);
 
   const hero = document.getElementById('hero');
   if (avail.length) {
