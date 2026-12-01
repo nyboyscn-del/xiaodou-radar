@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-12-01 21:48 北京时间",
-  "lastSinceId": "2127757526213255588",
-  "total": 15,
-  "available": 10,
+  "lastUpdated": "2026-12-01 22:03 北京时间",
+  "lastSinceId": "2127762718346428591",
+  "total": 16,
+  "available": 11,
   "codes": [
+    {
+      "code": "PE2FMV",
+      "postId": "2127762718346428591",
+      "author": "geddy",
+      "postUrl": "https://x.com/geddy/status/2127762718346428591",
+      "postedAt": "2026-12-01 21:52:18 北京时间",
+      "postedAtUtc": "2026-12-01T13:52:18.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-03 21:47",
+      "platform": "X",
+      "source": "good1uck"
+    },
     {
       "code": "7VVY6L",
       "postId": "2127757526213255588",
