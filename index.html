@@ -33,6 +33,10 @@
   .tipbar { background: #f0f6ff; border: 1px solid #c9defc; border-radius: 12px; padding: 12px 16px; margin: 14px 0; font-size: 13px; line-height: 1.9; }
   .tipbar b.t { color: #1c6fe0; }
   .tipbar ul { margin: 4px 0 0; padding-left: 18px; }
+  .relaybar { background: #f0f6ff; border: 1px solid #c9defc; border-radius: 12px; padding: 14px 16px; margin: 14px 0; font-size: 13px; line-height: 1.7; }
+  .relaybar b.t { color: #1c6fe0; }
+  .relaybar .relaybtn { background: #1c6fe0; color: #fff; border: 0; border-radius: 999px; padding: 9px 24px; font-size: 14px; font-weight: 700; cursor: pointer; margin-top: 10px; }
+  .relaybar .relaybtn:hover { background: #155bc0; }
   button.copy { background: #e8590c; color: #fff; border: 0; border-radius: 8px; padding: 8px 22px; font-size: 15px; cursor: pointer; margin-top: 10px; }
   button.copy:active { opacity: .8; }
   button.next { background: #fff; color: #1c2333; border: 1px solid #d5d9e2; border-radius: 8px; padding: 8px 18px; font-size: 14px; cursor: pointer; margin-top: 10px; margin-left: 8px; }
@@ -108,6 +112,12 @@
       <li><b>有效期</b>：部分码带有效期，列表里会标出来；过期的码巡检会自动剔除。</li>
       <li><b>抢码提醒</b>：打开下面的「有新可用码时响一声」，新码一到就知道，不用一直刷。</li>
     </ul>
+  </div>
+
+  <div class="relaybar">
+    <b class="t">用上了？回传一枚，帮下一个人</b><br>
+    注册成功后，你也会拿到一枚自己的邀请码。用不上的话回传到这里，下一位就不用到处找码了。<br>
+    <button class="relaybtn" id="relayGo">回传我的邀请码</button>
   </div>
 
   <div class="notice"><b>⚠️ 别付钱买码。</b>闲鱼等平台已有人反映买码被骗，还有卖家要求先付押金、激活后把新生成的码返还再转卖的套路。本站的码全部来自公开分享，免费。</div>
@@ -324,6 +334,11 @@ document.getElementById('reportCopy').onclick = e => {
     const b = e.target, old = b.textContent; b.textContent = '已复制 ✓';
     setTimeout(() => b.textContent = old, 1200);
   });
+};
+document.getElementById('relayGo').onclick = () => {
+  const bar = document.querySelector('.reportbar');
+  if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  if (IS_CN) document.getElementById('reportCode').focus();
 };
 load();
 setInterval(load, 30000);
