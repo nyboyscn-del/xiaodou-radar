@@ -1,21 +1,7 @@
 {
-  "lastUpdated": "2026-12-02 22:48 北京时间",
+  "lastUpdated": "2026-12-02 23:03 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 1,
+  "total": 0,
   "available": 0,
-  "codes": [
-    {
-      "code": "RDMA7Z",
-      "postId": "2127777310376108203",
-      "author": "Muelsyse201",
-      "postUrl": "https://x.com/Muelsyse201/status/2127777310376108203",
-      "postedAt": "2026-12-01 22:50:17 北京时间",
-      "postedAtUtc": "2026-12-01T14:50:17.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-03 22:48",
-      "platform": "X",
-      "source": "good1uck"
-    }
-  ]
+  "codes": []
 }
