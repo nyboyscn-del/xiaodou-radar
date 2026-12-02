@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02 12:48 北京时间",
+  "lastUpdated": "2026-12-02 13:03 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 7,
-  "available": 5,
+  "total": 6,
+  "available": 4,
   "codes": [
     {
       "code": "RDMA7Z",
@@ -79,19 +79,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-03 11:04",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "H3XXM7",
-      "postId": "2127628447589568683",
-      "author": "jionghuizhang",
-      "postUrl": "https://x.com/jionghuizhang/status/2127628447589568683",
-      "postedAt": "2026-12-01 12:58:45 北京时间",
-      "postedAtUtc": "2026-12-01T04:58:45.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
       "platform": "X",
       "source": "good1uck"
     }
