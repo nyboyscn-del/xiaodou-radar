@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02 21:18 北京时间",
+  "lastUpdated": "2026-12-02 21:33 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 3,
-  "available": 2,
+  "total": 2,
+  "available": 1,
   "codes": [
     {
       "code": "RDMA7Z",
@@ -27,19 +27,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-03 21:47",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "7VVY6L",
-      "postId": "2127757526213255588",
-      "author": "McdonaldEd6535",
-      "postUrl": "https://x.com/McdonaldEd6535/status/2127757526213255588",
-      "postedAt": "2026-12-01 21:31:40 北京时间",
-      "postedAtUtc": "2026-12-01T13:31:40.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "",
       "platform": "X",
       "source": "good1uck"
     }
