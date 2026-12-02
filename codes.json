@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-02 08:33 北京时间",
+  "lastUpdated": "2026-12-02 08:48 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 11,
+  "total": 10,
   "available": 6,
   "codes": [
     {
@@ -131,19 +131,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2026-12-02 22:55",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "ESJX5V",
-      "postId": "2127564045108818423",
-      "author": "zaraxxxra",
-      "postUrl": "https://x.com/zaraxxxra/status/2127564045108818423",
-      "postedAt": "2026-12-01 08:42:51 北京时间",
-      "postedAtUtc": "2026-12-01T00:42:51.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-03 18:29",
       "platform": "X",
       "source": "good1uck"
     }
