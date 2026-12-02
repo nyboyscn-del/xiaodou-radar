@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02 11:48 北京时间",
+  "lastUpdated": "2026-12-02 12:03 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 9,
-  "available": 6,
+  "total": 7,
+  "available": 5,
   "codes": [
     {
       "code": "RDMA7Z",
@@ -92,32 +92,6 @@
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "UUXQZ7",
-      "postId": "2127611614866346023",
-      "author": "y8367957449401",
-      "postUrl": "https://x.com/y8367957449401/status/2127611614866346023",
-      "postedAt": "2026-12-01 11:51:52 北京时间",
-      "postedAtUtc": "2026-12-01T03:51:52.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-03 11:48",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "UWDS9L",
-      "postId": "2127611179464081639",
-      "author": "PseudoGasby",
-      "postUrl": "https://x.com/PseudoGasby/status/2127611179464081639",
-      "postedAt": "2026-12-01 11:50:08 北京时间",
-      "postedAtUtc": "2026-12-01T03:50:08.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-02 22:55",
       "platform": "X",
       "source": "good1uck"
     }
