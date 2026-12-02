@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-02 11:03 北京时间",
+  "lastUpdated": "2026-12-02 11:18 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 10,
+  "total": 9,
   "available": 6,
   "codes": [
     {
@@ -53,19 +53,6 @@
       "replyCount": 1,
       "status": "maybe_used",
       "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "4SBUW6",
-      "postId": "2127703893710954870",
-      "author": "twli001",
-      "postUrl": "https://x.com/twli001/status/2127703893710954870",
-      "postedAt": "2026-12-01 17:58:33 北京时间",
-      "postedAtUtc": "2026-12-01T09:58:33.000Z",
-      "replyCount": 1,
-      "status": "maybe_used",
-      "expires": "2026-12-02 11:16",
       "platform": "X",
       "source": "good1uck"
     },
