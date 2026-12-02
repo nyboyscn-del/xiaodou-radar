@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02 08:18 北京时间",
+  "lastUpdated": "2026-12-02 08:33 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 13,
-  "available": 8,
+  "total": 11,
+  "available": 6,
   "codes": [
     {
       "code": "RDMA7Z",
@@ -144,32 +144,6 @@
       "replyCount": 1,
       "status": "maybe_used",
       "expires": "2026-12-03 18:29",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "KCQU6J",
-      "postId": "2127560839591063783",
-      "author": "shension",
-      "postUrl": "https://x.com/shension/status/2127560839591063783",
-      "postedAt": "2026-12-01 08:30:06 北京时间",
-      "postedAtUtc": "2026-12-01T00:30:06.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-02 18:00",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "8A9GKS",
-      "postId": "2127560502280949934",
-      "author": "tangchen1232",
-      "postUrl": "https://x.com/tangchen1232/status/2127560502280949934",
-      "postedAt": "2026-12-01 08:28:46 北京时间",
-      "postedAtUtc": "2026-12-01T00:28:46.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-03 08:18",
       "platform": "X",
       "source": "good1uck"
     }
