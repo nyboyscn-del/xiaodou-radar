@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02 17:48 北京时间",
+  "lastUpdated": "2026-12-02 18:03 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 5,
-  "available": 3,
+  "total": 4,
+  "available": 2,
   "codes": [
     {
       "code": "RDMA7Z",
@@ -53,19 +53,6 @@
       "replyCount": 1,
       "status": "maybe_used",
       "expires": "",
-      "platform": "X",
-      "source": "good1uck"
-    },
-    {
-      "code": "53EM4N",
-      "postId": "2127702198385836034",
-      "author": "d515399",
-      "postUrl": "https://x.com/d515399/status/2127702198385836034",
-      "postedAt": "2026-12-01 17:51:49 北京时间",
-      "postedAtUtc": "2026-12-01T09:51:49.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-03 16:29",
       "platform": "X",
       "source": "good1uck"
     }
