@@ -5,6 +5,7 @@
   A. good1uck/xiaodou-codes 的 codes.json（上游巡检站，约 5 分钟更新）
   B. CCCcccxxxrrr/xiaodou-codes 的 codes.json（多平台补充，字段不同，做映射）
   C. 自有 X 搜索（twitterapi 连接器，可选；失败/限额时跳过，不阻断 A/B）
+  E. paipiange/xiaodou-codes 的 codes.json（公开码池，仍在更新；顶层是 dict，码在 codes 键下）
 
 规则（对齐社区站通行口径）：
   - 码必须是 6 位字母数字、字母与数字都要有；全字母英文词（OPENAI/PRINTF 等）剔除
@@ -73,6 +74,21 @@ def norm_good(x):
         "expires": x.get("expires", ""),
         "platform": x.get("platform", "X"),
         "source": "good1uck",
+    }
+
+def norm_paipian(x):
+    return {
+        "code": x.get("code", "").upper(),
+        "postId": x.get("postId", ""),
+        "author": x.get("author", ""),
+        "postUrl": x.get("postUrl", ""),
+        "postedAt": x.get("postedAt", ""),
+        "postedAtUtc": x.get("postedAtUtc", ""),
+        "replyCount": x.get("replyCount", 0),
+        "status": x.get("status", "maybe_used"),
+        "expires": x.get("expires", ""),
+        "platform": x.get("platform") or "社区分享",
+        "source": "paipiange",
     }
 
 def norm_ccc(x):
@@ -167,6 +183,15 @@ def main():
                 merged[n["code"]] = n
     except Exception as e:
         print(f"[patrol] source B failed: {e}", file=sys.stderr)
+    # E
+    try:
+        e = fetch_json("https://raw.githubusercontent.com/paipiange/xiaodou-codes/main/codes.json")
+        for x in e.get("codes", []):
+            n = norm_paipian(x)
+            if valid_code(n["code"]) and n["status"] != "confirmed_used" and n["code"] not in merged:
+                merged[n["code"]] = n
+    except Exception as ex:
+        print(f"[patrol] source E failed: {ex}", file=sys.stderr)
     # C
     for n in own_search(set(merged)):
         merged[n["code"]] = n
