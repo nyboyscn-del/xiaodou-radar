@@ -6,6 +6,7 @@
   B. CCCcccxxxrrr/xiaodou-codes 的 codes.json（多平台补充，字段不同，做映射）
   C. 自有 X 搜索（twitterapi 连接器，可选；失败/限额时跳过，不阻断 A/B）
   E. paipiange/xiaodou-codes 的 codes.json（公开码池，仍在更新；顶层是 dict，码在 codes 键下）
+  F. Jimeng 公开数据 feed（官方接口校验过 status 与 expire_at，用于给现有码池做质量校正；码在 codes 键下，snake_case 字段）
 
 规则（对齐社区站通行口径）：
   - 码必须是 6 位字母数字、字母与数字都要有；全字母英文词（OPENAI/PRINTF 等）剔除
@@ -114,6 +115,39 @@ def norm_ccc(x):
         "source": "ccc",
     }
 
+def norm_jimeng(x):
+    rep = x.get("reply_count") or 0
+    st = x.get("status")
+    if st == "available":
+        status = "maybe_available"
+    elif st == "unknown":
+        status = "maybe_available" if rep == 0 else "maybe_used"
+    else:
+        status = "maybe_used"
+    exp = x.get("expire_at") or 0
+    expires = ""
+    if isinstance(exp, (int, float)) and exp > 0:
+        try:
+            expires = datetime.fromtimestamp(exp, BJ).strftime("%Y-%m-%d %H:%M:%S")
+        except Exception:
+            expires = ""
+    label = (x.get("source_label") or "")
+    parts = label.split("·")
+    platform = parts[-1].strip() if parts and parts[-1].strip() else "社区分享"
+    return {
+        "code": (x.get("code") or "").upper(),
+        "postId": "",
+        "author": x.get("author") or "社区分享",
+        "postUrl": x.get("source_url") or "",
+        "postedAt": x.get("posted_at") or "",
+        "postedAtUtc": x.get("posted_at_utc") or "",
+        "replyCount": rep,
+        "status": status,
+        "expires": expires,
+        "platform": platform,
+        "source": "jimeng",
+    }
+
 CODE_RE = re.compile(r"(?<![A-Z0-9])([A-Z0-9]{6})(?![A-Z0-9])")
 
 def own_search(existing):
@@ -192,6 +226,41 @@ def main():
                 merged[n["code"]] = n
     except Exception as ex:
         print(f"[patrol] source E failed: {ex}", file=sys.stderr)
+    # F
+    try:
+        f = fetch_json("https://adzukibeancode.rule.bot.cd/data/codes.json")
+        codes_list = f.get("codes", [])
+        jmap = {}
+        for x in codes_list:
+            c = (x.get("code") or "").upper()
+            if c:
+                jmap[c] = x
+        for c in list(merged.keys()):
+            jm = jmap.get(c)
+            if not jm:
+                continue
+            st = jm.get("status")
+            if st in ("used", "expired"):
+                del merged[c]
+                continue
+            if st == "available" and jm.get("verified") is True:
+                cur = merged[c]
+                cur["status"] = "maybe_available"
+                if not cur.get("expires"):
+                    exp = jm.get("expire_at") or 0
+                    if isinstance(exp, (int, float)) and exp > 0:
+                        try:
+                            cur["expires"] = datetime.fromtimestamp(exp, BJ).strftime("%Y-%m-%d %H:%M:%S")
+                        except Exception:
+                            pass
+        for x in codes_list:
+            if x.get("status") in ("used", "expired"):
+                continue
+            n = norm_jimeng(x)
+            if valid_code(n["code"]) and n["code"] not in merged:
+                merged[n["code"]] = n
+    except Exception as ex:
+        print(f"[patrol] source F failed: {ex}", file=sys.stderr)
     # C
     for n in own_search(set(merged)):
         merged[n["code"]] = n
