@@ -1,7 +1,60 @@
 {
-  "lastUpdated": "2026-12-06 03:33 北京时间",
+  "lastUpdated": "2026-12-06 03:46 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 0,
-  "available": 0,
-  "codes": []
+  "total": 4,
+  "available": 4,
+  "codes": [
+    {
+      "code": "3ZAUYB",
+      "postId": "",
+      "author": "社区分享",
+      "postUrl": "https://activity.doubao.com/ug/invite-share/3ZAUYB",
+      "postedAt": "2026-12-06 00:14:49 北京时间",
+      "postedAtUtc": "2026-12-05T16:14:49.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "社区分享",
+      "source": "paipiange"
+    },
+    {
+      "code": "59BUUN",
+      "postId": "",
+      "author": "社区分享",
+      "postUrl": "https://activity.doubao.com/ug/invite-share/59BUUN",
+      "postedAt": "2026-12-06 00:14:49 北京时间",
+      "postedAtUtc": "2026-12-05T16:14:49.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "社区分享",
+      "source": "paipiange"
+    },
+    {
+      "code": "Z1GH12",
+      "postId": "",
+      "author": "社区分享",
+      "postUrl": "https://activity.doubao.com/ug/invite-share/Z1GH12",
+      "postedAt": "2026-12-06 00:06:39 北京时间",
+      "postedAtUtc": "2026-12-05T16:06:39.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "社区分享",
+      "source": "paipiange"
+    },
+    {
+      "code": "TXDDM6",
+      "postId": "",
+      "author": "社区分享",
+      "postUrl": "https://activity.doubao.com/ug/invite-share/TXDDM6",
+      "postedAt": "2026-12-06 00:06:39 北京时间",
+      "postedAtUtc": "2026-12-05T16:06:39.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "",
+      "platform": "社区分享",
+      "source": "paipiange"
+    }
+  ]
 }
