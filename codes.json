@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07 10:03 北京时间",
+  "lastUpdated": "2026-12-07 10:18 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 2,
-  "available": 2,
+  "total": 1,
+  "available": 1,
   "codes": [
     {
       "code": "H43C5U",
@@ -16,19 +16,6 @@
       "expires": "2026-12-08 10:24:29",
       "platform": "社区分享",
       "source": "paipiange"
-    },
-    {
-      "code": "NJ8VKZ",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/note/7716159575447623311",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2026-12-08 18:24:42",
-      "platform": "回答",
-      "source": "jimeng"
     }
   ]
 }
