@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-10 19:33 北京时间",
+  "lastUpdated": "2026-12-10 19:48 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 0,
-  "available": 0,
-  "codes": []
+  "total": 1,
+  "available": 1,
+  "codes": [
+    {
+      "code": "7DGSBE",
+      "postId": "",
+      "author": "Quora 用户",
+      "postUrl": "https://yidinghuiziyou.com/alpha/2130691917759590574/",
+      "postedAt": "",
+      "postedAtUtc": "",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-18 23:59:41",
+      "platform": "回答",
+      "source": "jimeng"
+    }
+  ]
 }
