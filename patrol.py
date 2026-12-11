@@ -8,14 +8,14 @@
   E. paipiange/xiaodou-codes 的 codes.json（公开码池，仍在更新；顶层是 dict，码在 codes 键下）
   F. Jimeng 公开数据 feed（官方接口校验过 status 与 expire_at，用于给现有码池做质量校正；码在 codes 键下，snake_case 字段）
   G. 豆小助 douxiaozhu.app（内嵌结构化数据，X 平台邀请码；失败/无匹配时跳过，不阻断其余源）
-  官方校验：豆包官方接口 POST 校验 24 小时内新码（缓存 24h、每轮最多请求 40 次），剔除假码与已过期码；不确定的保留原码
+  官方校验：豆包官方接口 POST 校验入池码（缓存 24h、每轮最多请求 40 次），剔除假码与已过期码；不确定的保留原码
 
 规则（对齐社区站通行口径）：
   - 码必须是 6 位字母数字、字母与数字都要有；全字母英文词（OPENAI/PRINTF 等）剔除
   - 状态按原帖回复数推断：0 回复 = maybe_available，否则 maybe_used
   - 同码去重，保留信息更全/更新的一条；新码在前（按发帖时间倒序）
   - 已过期（expires 已过）的不收录；confirmed_used 不收录
-  - 只留 24 小时内新码：发帖时间距今超过 24 小时的不收录（与首页定位句一致，2026-11-29 起）
+  - 只留 7 天内新码：发帖时间距今超过 7 天的不收录（与首页定位句一致，2026-12-11 起由 24 小时放宽）
 """
 import json, os, re, subprocess, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
@@ -456,13 +456,14 @@ def main():
         if exp_dt and exp_dt < now:
             continue
         pdt = parse_posted(n)
-        if pdt and pdt < now - timedelta(hours=24):
+        if pdt and pdt < now - timedelta(days=7):
             continue
         codes.append(n)
     # 官方接口校验 pass（缓存 24h、每轮最多请求 40 次，不确定的保留）
     codes = verify_pass(codes)
     def sortkey(n):
-        return n.get("postedAtUtc") or n.get("postedAt") or ""
+        # 无发帖时间的码（Jimeng 新鲜滴灌）按最新排，避免沉底
+        return n.get("postedAtUtc") or n.get("postedAt") or "9999-12-31"
     codes.sort(key=sortkey, reverse=True)
     codes = codes[:120]
     doc = {
