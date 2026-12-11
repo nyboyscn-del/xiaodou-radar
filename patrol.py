@@ -7,6 +7,8 @@
   C. 自有 X 搜索（twitterapi 连接器，可选；失败/限额时跳过，不阻断 A/B）
   E. paipiange/xiaodou-codes 的 codes.json（公开码池，仍在更新；顶层是 dict，码在 codes 键下）
   F. Jimeng 公开数据 feed（官方接口校验过 status 与 expire_at，用于给现有码池做质量校正；码在 codes 键下，snake_case 字段）
+  G. 豆小助 douxiaozhu.app（内嵌结构化数据，X 平台邀请码；失败/无匹配时跳过，不阻断其余源）
+  官方校验：豆包官方接口 POST 校验 24 小时内新码（缓存 24h、每轮最多请求 40 次），剔除假码与已过期码；不确定的保留原码
 
 规则（对齐社区站通行口径）：
   - 码必须是 6 位字母数字、字母与数字都要有；全字母英文词（OPENAI/PRINTF 等）剔除
@@ -15,7 +17,7 @@
   - 已过期（expires 已过）的不收录；confirmed_used 不收录
   - 只留 24 小时内新码：发帖时间距今超过 24 小时的不收录（与首页定位句一致，2026-11-29 起）
 """
-import json, os, re, subprocess, sys, urllib.request
+import json, os, re, subprocess, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 
 BJ = timezone(timedelta(hours=8))
@@ -28,6 +30,65 @@ def fetch_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 xiaodou-radar"})
     with urllib.request.urlopen(req, timeout=25) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def proxy_opener(timeout=25):
+    """代理感知 opener：读 HTTPS_PROXY/https_proxy，有则走代理，无则直连。"""
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+    if proxy:
+        return urllib.request.build_opener(
+            urllib.request.ProxyHandler({"https": proxy, "http": proxy})), proxy
+    return urllib.request.build_opener(), None
+
+
+def fetch_g_source():
+    """G 源「豆小助」：抓 douxiaozhu.app 首页，解析内嵌结构化数据。"""
+    out = []
+    opener, _ = proxy_opener(25)
+    req = urllib.request.Request("https://douxiaozhu.app/",
+                                 headers={"User-Agent": "Mozilla/5.0"})
+    with opener.open(req, timeout=25) as r:
+        html = r.read().decode("utf-8", "replace")
+    pat = re.compile(r'"code":"([A-Z0-9]{6})","source":"([^"]+)","postedAt":"([^"]+)","addedAt":"([^"]+)","status":"([^"]+)"')
+    for m in pat.finditer(html):
+        code = m.group(1)
+        post_url = m.group(2)
+        status = m.group(5)
+        if status in ("used", "expired", "invalid"):
+            continue
+        if not valid_code(code):
+            continue
+        post_id = ""
+        sm = re.search(r"/status/(\d+)", post_url)
+        if sm:
+            post_id = sm.group(1)
+        author = "豆小助"
+        am = re.search(r"x\.com/([^/]+)/status/", post_url)
+        if am:
+            author = am.group(1)
+        posted_at = m.group(3)
+        posted = posted_at
+        posted_utc = ""
+        try:
+            dt = datetime.fromisoformat(posted_at)
+            posted = dt.astimezone(BJ).strftime("%Y-%m-%d %H:%M:%S") + " 北京时间"
+            posted_utc = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        except Exception:
+            posted = posted_at
+        out.append({
+            "code": code,
+            "postUrl": post_url,
+            "postId": post_id,
+            "author": author,
+            "postedAt": posted,
+            "postedAtUtc": posted_utc,
+            "replyCount": 0,
+            "status": "maybe_available",
+            "expires": "",
+            "platform": "X",
+            "source": "douxiaozhu",
+        })
+    return out
 
 def valid_code(c):
     if not re.fullmatch(r"[A-Z0-9]{6}", c or ""):
@@ -194,6 +255,99 @@ def own_search(existing):
         print(f"[patrol] own-search skipped: {e}", file=sys.stderr)
     return out
 
+
+def verify_pass(codes):
+    """官方接口校验：对 codes 逐条 POST 校验，缓存 24h，每轮最多请求 40 次。
+    只剔除确定结论（假码 710010202、已过期）；不确定的保留原码。
+    返回新的 codes 列表；整体异常则返回原列表。"""
+    cache_path = HERE + "/verify-cache.json"
+    cache = {}
+    try:
+        with open(cache_path, encoding="utf-8") as f:
+            cache = json.load(f)
+        if not isinstance(cache, dict):
+            cache = {}
+    except Exception:
+        cache = {}
+    now = int(datetime.now(timezone.utc).timestamp())
+    opener, _ = proxy_opener(10)
+    VERIFY_URL = "https://activity.doubao.com/alice/ug/campaign/onboarding/invite_code/info/"
+    requested = 0
+    out = []
+    changed = False
+    try:
+        for n in codes:
+            code = n["code"]
+            hit = cache.get(code)
+            if hit and isinstance(hit, dict):
+                at = hit.get("at") or 0
+                if now - at < 24 * 3600:
+                    if hit.get("ok") is False:
+                        continue  # 已缓存为假码，剔除
+                    exp = hit.get("expire_at") or 0
+                    if exp > 0 and exp < now:
+                        continue  # 已过期，剔除
+                    if exp > 0 and not n.get("expires"):
+                        try:
+                            n["expires"] = datetime.fromtimestamp(exp, BJ).strftime("%Y-%m-%d %H:%M:%S")
+                        except Exception:
+                            pass
+                    out.append(n)
+                    continue
+            if requested >= 40:
+                out.append(n)  # 超过请求上限，直接保留
+                continue
+            requested += 1
+            req = urllib.request.Request(
+                VERIFY_URL,
+                data=json.dumps({"share_id": "M-" + code}).encode("utf-8"),
+                headers={
+                    "Content-Type": "application/json",
+                    "Referer": "https://activity.doubao.com/ug/invite-share/M-" + code,
+                    "User-Agent": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) "
+                                  "AppleWebKit/537.36 (KHTML, like Gecko) "
+                                  "Chrome/131.0.0.0 Safari/537.36",
+                },
+            )
+            try:
+                with opener.open(req, timeout=10) as r:
+                    resp = json.loads(r.read().decode("utf-8"))
+                rc = resp.get("code")
+                data = resp.get("data")
+                if rc == 0 and isinstance(data, dict):
+                    exp = int(data.get("expire_at") or 0)
+                    cache[code] = {"at": now, "ok": True, "expire_at": exp}
+                    changed = True
+                    if exp > 0 and exp < now:
+                        continue  # 已过期，剔除
+                    if exp > 0 and not n.get("expires"):
+                        try:
+                            n["expires"] = datetime.fromtimestamp(exp, BJ).strftime("%Y-%m-%d %H:%M:%S")
+                        except Exception:
+                            pass
+                    out.append(n)
+                elif rc == 710010202:
+                    cache[code] = {"at": now, "ok": False, "expire_at": 0}
+                    changed = True
+                    continue  # 官方判定假码，剔除
+                else:
+                    print(f"[patrol] verify {code} inconclusive: code={rc}", file=sys.stderr)
+                    out.append(n)
+            except Exception as e:
+                print(f"[patrol] verify {code} inconclusive: {e}", file=sys.stderr)
+                out.append(n)
+            time.sleep(0.3)
+    except Exception as e:
+        print(f"[patrol] verify pass failed: {e}", file=sys.stderr)
+        return codes
+    if changed:
+        try:
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(cache, f, ensure_ascii=False)
+        except Exception:
+            pass
+    return out
+
 def main():
     merged = {}
     # A
@@ -261,6 +415,13 @@ def main():
                 merged[n["code"]] = n
     except Exception as ex:
         print(f"[patrol] source F failed: {ex}", file=sys.stderr)
+    # G
+    try:
+        for n in fetch_g_source():
+            if n["code"] not in merged:
+                merged[n["code"]] = n
+    except Exception as e:
+        print(f"[patrol] source G failed: {e}", file=sys.stderr)
     # C
     for n in own_search(set(merged)):
         merged[n["code"]] = n
@@ -298,6 +459,8 @@ def main():
         if pdt and pdt < now - timedelta(hours=24):
             continue
         codes.append(n)
+    # 官方接口校验 pass（缓存 24h、每轮最多请求 40 次，不确定的保留）
+    codes = verify_pass(codes)
     def sortkey(n):
         return n.get("postedAtUtc") or n.get("postedAt") or ""
     codes.sort(key=sortkey, reverse=True)
