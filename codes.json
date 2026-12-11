@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-11 16:33 北京时间",
+  "lastUpdated": "2026-12-11 16:48 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 12,
-  "available": 12,
+  "total": 11,
+  "available": 11,
   "codes": [
     {
       "code": "T7QFFA",
@@ -141,19 +141,6 @@
       "postUrl": "https://activity.doubao.com/ug/invite-share/2U4R5Y",
       "postedAt": "2026-12-05 00:05:19 北京时间",
       "postedAtUtc": "2026-12-04T16:05:19.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "社区分享",
-      "source": "paipiange"
-    },
-    {
-      "code": "XZAUA2",
-      "postId": "",
-      "author": "社区分享",
-      "postUrl": "https://activity.doubao.com/ug/invite-share/XZAUA2",
-      "postedAt": "2026-12-04 16:44:35 北京时间",
-      "postedAtUtc": "2026-12-04T08:44:35.000Z",
       "replyCount": 0,
       "status": "maybe_available",
       "expires": "2027-12-30 23:59:59",
