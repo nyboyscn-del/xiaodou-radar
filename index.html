@@ -106,6 +106,10 @@
       <button class="mini" id="reportCopy" style="margin-left:8px;">复制文案</button>
       <button class="xbtn" id="reportSubmit" style="display:none;margin-left:8px;">提交</button>
     </span>
+    <br><span style="display:inline-block;margin-top:8px;">
+      🔖 一键抓取：把这个按钮拖到浏览器书签栏，在任何看到邀请码的页面点一下，自动抓取并提交
+      <a id="grabBookmarklet" class="xbtn" href="javascript:(()%20%3D%3E%20%7B%0A%20%20const%20endpoint%20%3D%20'https%3A%2F%2Fwx.nyboys.top%2Fapi%2Freport'%3B%0A%20%20const%20fallback%20%3D%20'https%3A%2F%2Fxiaodou.nyboys.top%2F%23grab%3D'%3B%0A%20%20const%20valid%20%3D%20c%20%3D%3E%20%2F%5E%5BA-Z0-9%5D%7B6%7D%24%2F.test(c)%3B%0A%20%20const%20cands%20%3D%20new%20Set()%3B%0A%20%20const%20texts%20%3D%20%5B%5D%3B%0A%20%20document.querySelectorAll('a%5Bhref%5D').forEach(a%20%3D%3E%20%7B%20const%20v%20%3D%20a.getAttribute('href')%3B%20if%20(v)%20texts.push(v)%3B%20%7D)%3B%0A%20%20if%20(document.body%20%26%26%20document.body.innerText)%20texts.push(document.body.innerText)%3B%0A%20%20const%20reHi%20%3D%20%2FM-(%5BA-Z0-9%5D%7B6%7D)%2Fg%3B%0A%20%20for%20(const%20t%20of%20texts)%20%7B%0A%20%20%20%20let%20m%3B%0A%20%20%20%20while%20((m%20%3D%20reHi.exec(t)))%20cands.add(m%5B1%5D.toUpperCase())%3B%0A%20%20%7D%0A%20%20if%20(cands.size%20%3D%3D%3D%200)%20%7B%0A%20%20%20%20const%20upper%20%3D%20(document.body%20%26%26%20document.body.innerText)%20%3F%20document.body.innerText.toUpperCase()%20%3A%20''%3B%0A%20%20%20%20const%20reMix%20%3D%20%2F%5Cb(%3F%3D%5BA-Z0-9%5D*%5B0-9%5D)(%3F%3D%5BA-Z0-9%5D*%5BA-Z%5D)%5BA-Z0-9%5D%7B6%7D%5Cb%2Fg%3B%0A%20%20%20%20let%20m%3B%0A%20%20%20%20while%20((m%20%3D%20reMix.exec(upper))%20%26%26%20cands.size%20%3C%2010)%20cands.add(m%5B0%5D)%3B%0A%20%20%7D%0A%20%20const%20codes%20%3D%20%5B...cands%5D.filter(valid).slice(0%2C%2010)%3B%0A%20%20if%20(codes.length%20%3D%3D%3D%200)%20%7B%20alert('%E6%9C%AC%E9%A1%B5%E6%B2%A1%E6%89%BE%E5%88%B0%E7%96%91%E4%BC%BC%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81')%3B%20return%3B%20%7D%0A%20%20if%20(!confirm('%E6%89%BE%E5%88%B0%E7%96%91%E4%BC%BC%E5%B0%8F%E8%B1%86%E9%82%80%E8%AF%B7%E7%A0%81%EF%BC%9A'%20%2B%20codes.join('%2C')%20%2B%20'%5Cn%E6%8F%90%E4%BA%A4%E5%88%B0%E8%B1%86%E7%A0%81%E9%9B%B7%E8%BE%BE%EF%BC%9F'))%20return%3B%0A%20%20let%20ok%20%3D%200%3B%0A%20%20Promise.all(codes.map(code%20%3D%3E%0A%20%20%20%20fetch(endpoint%2C%20%7B%20method%3A%20'POST'%2C%20headers%3A%20%7B%20'Content-Type'%3A%20'application%2Fjson'%20%7D%2C%20body%3A%20JSON.stringify(%7B%20code%20%7D)%20%7D)%0A%20%20%20%20%20%20.then(r%20%3D%3E%20%7B%20if%20(r.ok)%20ok%2B%2B%3B%20%7D)%0A%20%20%20%20%20%20.catch(()%20%3D%3E%20%7B%7D)%0A%20%20)).then(()%20%3D%3E%20%7B%0A%20%20%20%20if%20(ok%20%3D%3D%3D%20codes.length)%20%7B%20alert('%E5%B7%B2%E6%8F%90%E4%BA%A4%20'%20%2B%20ok%20%2B%20'%20%E6%9E%9A%EF%BC%8C%E7%BA%A6%2015%20%E5%88%86%E9%92%9F%E5%86%85%E6%94%B6%E5%BD%95')%3B%20return%3B%20%7D%0A%20%20%20%20window.open(fallback%20%2B%20codes.join('%2C'))%3B%0A%20%20%20%20alert('%E5%B7%B2%E6%89%93%E5%BC%80%E8%B1%86%E7%A0%81%E9%9B%B7%E8%BE%BE%E5%AE%8C%E6%88%90%E6%8F%90%E4%BA%A4')%3B%0A%20%20%7D)%3B%0A%7D)()%3B" onclick="alert('请把这个按钮拖到浏览器书签栏，在看到邀请码的页面上点击它'); return false;">📥 抓取小豆码</a>
+    </span>
   </div>
 
   <div class="tipbar">
@@ -365,6 +369,38 @@ document.getElementById('relayGo').onclick = () => {
   if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
   if (IS_CN) document.getElementById('reportCode').focus();
 };
+
+/* 一键抓取回填：#grab=<code1>,<code2>…（bookmarklet 的 fetch 被目标站 CSP 拦截时兜底落地到本页）
+   只留 6 位字母数字、去重、上限 10；确认后逐枚 POST 到报码接口；结果写进 #reportNote */
+(function handleGrabHash() {
+  const h = location.hash || '';
+  if (h.indexOf('#grab=') !== 0) return;
+  const raw = h.slice('#grab='.length);
+  const seen = new Set();
+  const codes = [];
+  for (const part of raw.split(',')) {
+    const p = part.trim().toUpperCase();
+    if (/^[A-Z0-9]{6}$/.test(p) && !seen.has(p)) { seen.add(p); codes.push(p); }
+    if (codes.length >= 10) break;
+  }
+  if (codes.length && confirm('抓到邀请码：' + codes.join(',') + '\n提交到豆码雷达？')) {
+    (async () => {
+      let ok = 0;
+      for (const code of codes) {
+        try {
+          const r = await fetch('https://wx.nyboys.top/api/report', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code }) });
+          const j = await r.json();
+          if (j.ok) ok++;
+        } catch (e) {}
+      }
+      const note = document.getElementById('reportNote');
+      if (note) note.textContent = '已提交 ' + ok + ' 枚，约 15 分钟内收录';
+    })();
+  }
+  try { history.replaceState(null, '', location.pathname + location.search); }
+  catch (e) { location.hash = ''; }
+})();
+
 load();
 setInterval(load, 30000);
 </script>
