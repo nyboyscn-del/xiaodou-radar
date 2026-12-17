@@ -1,9 +1,22 @@
 {
-  "lastUpdated": "2026-12-18 00:19 北京时间",
+  "lastUpdated": "2026-12-18 04:41 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 1,
-  "available": 1,
+  "total": 2,
+  "available": 2,
   "codes": [
+    {
+      "code": "LK6VNT",
+      "postId": "",
+      "author": "Quora 用户",
+      "postUrl": "https://www.douyin.com/note/7720202375928480463",
+      "postedAt": "",
+      "postedAtUtc": "",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2027-12-30 23:59:59",
+      "platform": "回答",
+      "source": "jimeng"
+    },
     {
       "code": "QHB963",
       "postId": "",
