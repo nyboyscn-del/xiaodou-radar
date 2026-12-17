@@ -1,73 +1,7 @@
 {
-  "lastUpdated": "2026-12-17 06:55 北京时间",
+  "lastUpdated": "2026-12-17 11:04 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 5,
-  "available": 5,
-  "codes": [
-    {
-      "code": "NU7YH2",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7719849840598977846",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "T7QFFA",
-      "postUrl": "https://x.com/LIdayi1519/status/2130836646237192429",
-      "postId": "2130836646237192429",
-      "author": "LIdayi1519",
-      "postedAt": "2026-12-10 09:27:00 北京时间",
-      "postedAtUtc": "2026-12-10T01:27:00.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "X",
-      "source": "douxiaozhu"
-    },
-    {
-      "code": "SGVY3U",
-      "postUrl": "https://x.com/eastgod/status/2130835043631407444",
-      "postId": "2130835043631407444",
-      "author": "eastgod",
-      "postedAt": "2026-12-10 09:20:38 北京时间",
-      "postedAtUtc": "2026-12-10T01:20:38.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "X",
-      "source": "douxiaozhu"
-    },
-    {
-      "code": "YEY2MA",
-      "postUrl": "https://x.com/hncn64840812/status/2130834340414439500",
-      "postId": "2130834340414439500",
-      "author": "hncn64840812",
-      "postedAt": "2026-12-10 09:17:50 北京时间",
-      "postedAtUtc": "2026-12-10T01:17:50.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "X",
-      "source": "douxiaozhu"
-    },
-    {
-      "code": "W625JG",
-      "postUrl": "https://x.com/vk2048/status/2130826641941438937",
-      "postId": "2130826641941438937",
-      "author": "vk2048",
-      "postedAt": "2026-12-10 08:47:14 北京时间",
-      "postedAtUtc": "2026-12-10T00:47:14.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "X",
-      "source": "douxiaozhu"
-    }
-  ]
+  "total": 0,
+  "available": 0,
+  "codes": []
 }
