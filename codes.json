@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-17 11:04 北京时间",
+  "lastUpdated": "2026-12-17 17:51 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 0,
-  "available": 0,
-  "codes": []
+  "total": 1,
+  "available": 1,
+  "codes": [
+    {
+      "code": "QHB963",
+      "postId": "",
+      "author": "网友报码",
+      "postUrl": "",
+      "postedAt": "2026-12-17 11:06:29 北京时间",
+      "postedAtUtc": "2026-12-17T03:06:29.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2027-12-30 23:59:59",
+      "platform": "站内报码",
+      "source": "reported"
+    }
+  ]
 }
