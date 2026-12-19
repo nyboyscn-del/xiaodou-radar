@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-20 03:20 北京时间",
+  "lastUpdated": "2026-12-20 06:27 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 0,
-  "available": 0,
-  "codes": []
+  "total": 1,
+  "available": 1,
+  "codes": [
+    {
+      "code": "P49YC4",
+      "postId": "",
+      "author": "Quora 用户",
+      "postUrl": "https://www.douyin.com/video/7720540501350354186",
+      "postedAt": "",
+      "postedAtUtc": "",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2027-01-01 00:00:00",
+      "platform": "回答",
+      "source": "jimeng"
+    }
+  ]
 }
