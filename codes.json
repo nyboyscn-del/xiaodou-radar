@@ -1,7 +1,21 @@
 {
-  "lastUpdated": "2026-12-24 17:24 北京时间",
+  "lastUpdated": "2026-12-25 00:44 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 0,
-  "available": 0,
-  "codes": []
+  "total": 1,
+  "available": 1,
+  "codes": [
+    {
+      "code": "BA44DX",
+      "postId": "",
+      "author": "Quora 用户",
+      "postUrl": "https://www.douyin.com/video/7720150920369098022",
+      "postedAt": "",
+      "postedAtUtc": "",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2027-01-01 00:00:03",
+      "platform": "回答",
+      "source": "jimeng"
+    }
+  ]
 }
