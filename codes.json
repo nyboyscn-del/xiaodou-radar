@@ -1,34 +1,7 @@
 {
-  "lastUpdated": "2026-12-24 10:39 北京时间",
+  "lastUpdated": "2026-12-24 17:24 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 2,
-  "available": 2,
-  "codes": [
-    {
-      "code": "9Z2QMC",
-      "postId": "",
-      "author": "网友报码",
-      "postUrl": "",
-      "postedAt": "2026-12-22 14:28:57 北京时间",
-      "postedAtUtc": "2026-12-22T06:28:57.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "站内报码",
-      "source": "reported"
-    },
-    {
-      "code": "TLH58Y",
-      "postId": "",
-      "author": "网友报码",
-      "postUrl": "",
-      "postedAt": "2026-12-22 11:13:07 北京时间",
-      "postedAtUtc": "2026-12-22T03:13:07.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-12-30 23:59:59",
-      "platform": "站内报码",
-      "source": "reported"
-    }
-  ]
+  "total": 0,
+  "available": 0,
+  "codes": []
 }
