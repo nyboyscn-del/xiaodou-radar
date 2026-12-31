@@ -1,73 +1,7 @@
 {
-  "lastUpdated": "2026-12-31 07:55 北京时间",
+  "lastUpdated": "2026-12-31 13:22 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 5,
-  "available": 5,
-  "codes": [
-    {
-      "code": "X5XDPX",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7724590071411641627",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-01 00:00:18",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "KLYZU6",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7724590480813575464",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-01 00:00:18",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "C52V37",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7723079424874122506",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-01 00:00:02",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "99NN4E",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7724613976327277834",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-01 00:00:18",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "695ESE",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7722037035220913417",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-01 00:00:02",
-      "platform": "回答",
-      "source": "jimeng"
-    }
-  ]
+  "total": 0,
+  "available": 0,
+  "codes": []
 }
