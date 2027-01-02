@@ -1,34 +1,7 @@
 {
-  "lastUpdated": "2027-01-02 11:08 北京时间",
+  "lastUpdated": "2027-01-02 18:24 北京时间",
   "lastSinceId": "2127777310376108203",
-  "total": 2,
-  "available": 2,
-  "codes": [
-    {
-      "code": "WR9TZB",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7725342008050470154",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-31 00:01:15",
-      "platform": "回答",
-      "source": "jimeng"
-    },
-    {
-      "code": "6NGUS9",
-      "postId": "",
-      "author": "Quora 用户",
-      "postUrl": "https://www.douyin.com/video/7725416177519195554",
-      "postedAt": "",
-      "postedAtUtc": "",
-      "replyCount": 0,
-      "status": "maybe_available",
-      "expires": "2027-01-31 00:00:56",
-      "platform": "回答",
-      "source": "jimeng"
-    }
-  ]
+  "total": 0,
+  "available": 0,
+  "codes": []
 }
